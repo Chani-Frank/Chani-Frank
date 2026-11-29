@@ -19,9 +19,21 @@
 
 ---
 
-✨ **Featured Projects**
-1. **[פיני (Pini) – The Phoenix RAG Assistant](#)**: סוכן AI לשירות לקוחות מבוסס RAG עבור חברת הביטוח הפניקס, השולף מידע ממאגר וקטורי שנסרק מהאתר הציבורי של החברה, מציג קישורים למקורות, תומך בשאלות נפוצות עם מטמון (Cache) ומאובטח באמצעות Row-Level Security (RLS).  
-   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat&logo=google&logoColor=white) ![Live Demo](https://phoenix-bot-cnwba6ntz228n4smyrewvh.streamlit.app/)
+<div align="left" dir="ltr">
+
+#### ✨ Featured Projects
+
+**🤖 [Pini – The Phoenix RAG Assistant](https://phoenix-bot-cnwba6ntz228n4smyrewvh.streamlit.app/)**  
+A **RAG-based** AI customer support agent built for The Phoenix Insurance Company. It retrieves information from a vector database scraped from the company's public website, provides direct source links, supports cached FAQs for instant responses, and is secured using Row-Level Security (RLS).
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat&logo=google&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/-Live_Demo-BD93F9?style=flat&logo=streamlit&logoColor=white)](https://phoenix-bot-cnwba6ntz228n4smyrewvh.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/-Source_Code-181717?style=flat&logo=github&logoColor=white)](https://github.com/Chani-Frank/YOUR-REPO-NAME)
+
+</div>
 
 ---
 
